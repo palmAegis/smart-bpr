@@ -1,0 +1,7 @@
+id,time,batch,machine,material,defect_score,thickness_dev,melt_temp,mass_kg,status,action,disposition
+QC-0001,1:16:44 PM,B-001,Cast Line 1,Mono-Material Laminate,0.15,2,250,25,PASSED,Logged as accepted,-
+QC-0002,1:17:37 PM,B-002,Cast Line 1,PIR/PCR Recycled Resin,0.5,6,255,30,WARNING,"Drift alert, adjust process settings",-
+QC-0003,1:18:42 PM,B-003,Cast Line 1,Stretch Film (4.5-9 um),0.85,10,265,40,AUTO-FLAGGED,"NCR created, roll held, maintenance requested (simulated)",Recovery
+QC-0004,2:34:41 PM,B-004,Cast Line 1,Stretch Film (4.5-9 um),0.25,3.5,248,28,PASSED,Logged as accepted,-
+QC-0005,2:35:06 PM,B-005,Cast Line 1,Mono-Material Laminate,0.3,7,252,32,WARNING,"Drift alert, adjust process settings",-
+QC-0006,2:35:33 PM,B-006,Cast Line 1,PIR/PCR Recycled Resin,0.72,4,251,45,AUTO-FLAGGED,"NCR created, roll held, maintenance requested (simulated)",Recovery
